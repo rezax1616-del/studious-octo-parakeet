@@ -1,1 +1,1 @@
-# studious-octo-parakeet
+# sudious-octo-parakeet
